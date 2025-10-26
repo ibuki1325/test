@@ -1,0 +1,7 @@
+.nav-link {
+  @apply text-foreground hover:text-primary transition-colors duration-200 font-medium;
+}
+
+.bg-gradient-radial {
+  background: var(--gradient-radial);
+}
